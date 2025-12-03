@@ -2,7 +2,7 @@ PROTO_PATH="./"
 OUT_PATH="./service"
 
 # Auth service
-GO_PACKAGE_AUTH="github.com/UsmonNuriddinzoda/shared-proto/service/authpb"
+GO_PACKAGE_AUTH="github.com/usmonnuriddinzoda/shared-proto/service/authpb"
 protoc \
   --proto_path=$PROTO_PATH \
   --go_out=$OUT_PATH --go_opt=Mauth.proto=$GO_PACKAGE_AUTH \
@@ -10,7 +10,7 @@ protoc \
   $PROTO_PATH/auth.proto
 
 # Payment service
-GO_PACKAGE_PAYMENT="github.com/UsmonNuriddinzoda/shared-proto/service/paymentpb"
+GO_PACKAGE_PAYMENT="github.com/usmonnuriddinzoda/shared-proto/service/paymentpb"
 protoc \
   --proto_path=$PROTO_PATH \
   --go_out=$OUT_PATH --go_opt=Mpayment.proto=$GO_PACKAGE_PAYMENT \
